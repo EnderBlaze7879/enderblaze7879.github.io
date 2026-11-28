@@ -1,0 +1,9 @@
+html {
+	background-image: url(../Backgrounds/Homepage_BG.svg); /* Adds the Background Image */
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: cover;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+}
+
